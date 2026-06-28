@@ -1,0 +1,14 @@
+# Core dependencies
+python-dotenv==1.0.0
+mysql-connector-python==8.2.0
+pymongo==4.6.1
+
+# Data validation
+pydantic==2.5.3
+email-validator==2.1.0
+
+# CLI
+rich==13.7.0
+
+# Utils
+python-dateutil==2.8.2
